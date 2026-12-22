@@ -1,0 +1,61 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ZenLock</string>
+    <string name="app_slogan">把时间花在值得的地方</string>
+
+    <!-- 无障碍服务 -->
+    <string name="accessibility_service_label">ZenLock 专注守护</string>
+    <string name="accessibility_service_description">用于在你打开需要专注限制的应用时，温柔地提醒你先想清楚访问目的。本应用只会读取你当前打开的应用名称（包名），不会读取屏幕内容、不会记录你的操作、不会上传任何数据，完全离线运行。</string>
+
+    <!-- 主界面 -->
+    <string name="main_title">ZenLock</string>
+    <string name="main_add_app">添加要限制的应用</string>
+    <string name="main_locked_count">已锁定 %1$d 个应用</string>
+    <string name="main_no_app">还没有限制任何应用，点上方按钮添加一个吧 ✨</string>
+    <string name="main_today_usage">今日 %1$s</string>
+    <string name="main_remove">移除</string>
+
+    <!-- 权限引导 -->
+    <string name="perm_accessibility_title">开启无障碍服务</string>
+    <string name="perm_accessibility_desc">检测你打开了哪个应用，这是锁定应用的前提</string>
+    <string name="perm_overlay_title">允许悬浮窗</string>
+    <string name="perm_overlay_desc">用于在你打开受限应用时弹出拦截界面</string>
+    <string name="perm_battery_title">关闭电池优化</string>
+    <string name="perm_battery_desc">防止系统在后台杀死守护服务导致拦截失效</string>
+    <string name="perm_usage_title">开启使用情况访问</string>
+    <string name="perm_usage_desc">备用检测：即使系统延迟推送，也能实时知道前台应用</string>
+    <string name="perm_granted">已开启</string>
+    <string name="perm_go_set">去开启</string>
+    <string name="perm_battery_guide">查看指引</string>
+    <string name="perm_tag_must">必须</string>
+    <string name="perm_tag_suggest">建议</string>
+
+    <!-- 拦截页 -->
+    <string name="intent_you_open">你正想打开</string>
+    <string name="intent_purpose_label">这次访问的目的是什么？</string>
+    <string name="intent_purpose_hint">例如：查一个菜谱</string>
+    <string name="intent_purpose_fuzzy">能再具体一点吗？比如「查资料」或「看一集更新的剧」</string>
+    <string name="intent_duration_label">规划用时</string>
+    <string name="intent_start">开始使用</string>
+    <string name="intent_back">先不用了</string>
+    <string name="intent_min">%1$d 分钟</string>
+
+    <!-- 犹豫期（倒数） -->
+    <string name="countdown_breath">给自己 15 秒，慢慢呼吸</string>
+    <string name="countdown_prompt">让心静一静，再决定要不要打开它</string>
+    <string name="countdown_confirm">嗯，打开吧</string>
+    <string name="countdown_cancel">先不看了</string>
+
+    <!-- 时间到页 -->
+    <string name="timeup_title">%1$s 时间到</string>
+    <string name="timeup_hint">你为这个应用设定的专注时间已经用完了。是继续完成手头的事，还是就此停手？</string>
+    <string name="timeup_extend">再延长 5 分钟</string>
+    <string name="timeup_close">就此停手</string>
+
+    <!-- 通知 -->
+    <string name="notification_channel_keeper">守护服务</string>
+    <string name="notification_keeper_title">ZenLock 正在守护你的专注</string>
+    <string name="notification_keeper_text">点击可管理要限制的应用</string>
+    <string name="notification_warn_title">距离规划结束还有 2 分钟</string>
+    <string name="notification_warn_text">任务完成了吗？</string>
+</resources>

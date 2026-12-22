@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 禅意配色：温柔、低饱和的绿/米白系 -->
+    <color name="zen_green">#4A8C6F</color>
+    <color name="zen_green_dark">#3A7260</color>
+    <color name="zen_bg">#F7F5F0</color>
+    <color name="zen_card">#FFFFFF</color>
+    <color name="zen_text">#2C2C2C</color>
+    <color name="zen_text_secondary">#8A8A8A</color>
+    <color name="zen_border">#E5E1D8</color>
+    <color name="zen_accent">#E0B45C</color>
+    <color name="zen_danger">#E05555</color>
+    <color name="zen_success">#4A8C6F</color>
+    <color name="zen_warning">#C98A3D</color>
+    <color name="zen_info">#4A90D9</color>
+    <color name="zen_transparent">#00000000</color>
+    <color name="zen_scrim">#B3000000</color>
+
+    <!-- 犹豫期（倒数）温馨暖色 -->
+    <color name="zen_warm">#E0B45C</color>
+    <color name="zen_warm_soft">#F2D9A6</color>
+    <color name="zen_warm_glow">#66E0B45C</color>
+    <color name="zen_warm_inner">#33F2D9A6</color>
+</resources>

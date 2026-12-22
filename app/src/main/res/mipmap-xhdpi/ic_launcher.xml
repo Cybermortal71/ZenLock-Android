@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- 圆角背景 -->
+    <path
+        android:fillColor="#4A8C6F"
+        android:pathData="M54,4 A50,50 0 1,1 54,104 A50,50 0 1,1 54,4 Z" />
+    <!-- 禅意叶片：代表温柔的生长与专注 -->
+    <path
+        android:fillColor="#F7F5F0"
+        android:pathData="M54,22 C40,34 34,46 34,58 C34,72 43,82 54,86 C65,82 74,72 74,58 C74,46 68,34 54,22 Z" />
+    <path
+        android:fillColor="#4A8C6F"
+        android:pathData="M54,34 L54,82 M54,34 C48,44 48,54 54,60 M54,34 C60,44 60,54 54,60" />
+</vector>

@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- 基础主题 -->
+    <style name="Theme.ZenLock" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/zen_green</item>
+        <item name="colorOnPrimary">@color/zen_card</item>
+        <item name="colorSecondary">@color/zen_accent</item>
+        <item name="android:colorBackground">@color/zen_bg</item>
+        <item name="colorSurface">@color/zen_card</item>
+        <item name="android:statusBarColor">@color/zen_bg</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:navigationBarColor">@color/zen_bg</item>
+    </style>
+
+    <!-- 拦截页 / 时间到页：透明背景 + 居中卡片 -->
+    <style name="Theme.ZenLock.Transparent" parent="Theme.ZenLock">
+        <item name="android:windowBackground">@color/zen_scrim</item>
+        <item name="android:windowIsTranslucent">true</item>
+        <item name="android:windowContentOverlay">@null</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:backgroundDimEnabled">false</item>
+    </style>
+
+    <!-- 卡片容器 -->
+    <style name="ZenCard">
+        <item name="android:background">@drawable/bg_card</item>
+        <item name="android:elevation">0dp</item>
+    </style>
+
+    <!-- 主按钮 -->
+    <style name="ZenButtonPrimary">
+        <item name="android:background">@drawable/bg_btn_primary</item>
+        <item name="android:textColor">@color/zen_card</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+
+    <!-- 次按钮 -->
+    <style name="ZenButtonGhost">
+        <item name="android:background">@drawable/bg_btn_ghost</item>
+        <item name="android:textColor">@color/zen_text_secondary</item>
+        <item name="android:textSize">15sp</item>
+        <item name="android:paddingTop">12dp</item>
+        <item name="android:paddingBottom">12dp</item>
+        <item name="android:gravity">center</item>
+        <item name="android:minHeight">48dp</item>
+    </style>
+</resources>

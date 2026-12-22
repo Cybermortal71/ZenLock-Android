@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  无障碍服务配置。
+  关键取舍（华为 HarmonyOS/EMUI 兼容）：
+  - accessibilityEventTypes 监听 windowStateChanged + windowsChanged，
+    华为系统对 windowStateChanged 事件有节流，补上 windowsChanged 提高捕获率。
+  - canRetrieveWindowContent 设为 false：本应用只读取包名，不读取屏幕内容。
+  - notificationTimeout 设较小值，让包名变化事件及时回调。
+  - accessibilityFlags 加 flagReportViewIds 无必要，保持 flagDefault。
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowsChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault"
+    android:canRetrieveWindowContent="false"
+    android:description="@string/accessibility_service_description"
+    android:notificationTimeout="50" />
